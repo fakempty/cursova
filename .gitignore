@@ -1,0 +1,15 @@
+# Visual Studio files
+.vs/
+out/
+build/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.db
+*.pdb
+*.obj
+*.exe
+*.idb
+*.ipch
